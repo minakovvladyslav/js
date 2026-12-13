@@ -1,0 +1,9 @@
+.ball {
+  width: 150px;
+  height: 150px;
+  background-color: red;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 150px;
+}
